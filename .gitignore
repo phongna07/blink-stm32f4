@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# STM32CubeIDE workspace metadata (not project-specific)
+.metadata/
+
+# Build output directories
+Debug/
+Release/
+
+# Generated build artifacts
+*.o
+*.d
+*.su
+*.cyclo
+*.list
+*.map
+*.elf
+*.hex
+*.bin
+
+# Eclipse/CubeIDE temporary files
+*.launches
+
+# Generic editor/system temporary files
+*~
+*.swp
+*.swo
